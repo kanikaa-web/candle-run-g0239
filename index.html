@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CANDLE RUN | G0239</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h2>🕯 CANDLE RUN <span>G0239</span></h2>
+    <button id="soundBtn">♫ SOUND ON</button>
+</header>
+
+<!-- MAIN MENU -->
+<section id="menuScreen" class="screen">
+    <div class="menu-card">
+        <p class="eyebrow">THE DARKNESS IS WAITING</p>
+        <h1>CANDLE<br><span>RUN</span></h1>
+        <p>One candle. One haunted maze. Find the keys and escape before the flame dies.</p>
+
+        <button id="playBtn" class="primary">START GAME</button>
+        <button id="howBtn" class="secondary">HOW TO PLAY</button>
+
+        <p class="difficulty">DIFFICULTY: MEDIUM</p>
+    </div>
+</section>
+
+<!-- GAME SCREEN -->
+<section id="gameScreen" class="hidden">
+
+    <div class="hud">
+        <div>LEVEL<br><strong id="levelLabel">01</strong></div>
+
+        <div>
+            CANDLE POWER
+            <div class="bar">
+                <div id="candleBar"></div>
+            </div>
+            <strong id="candleText">100%</strong>
+        </div>
+
+        <div>KEYS<br><strong id="keyText">0 / 1</strong></div>
+
+        <div>TIME<br><strong id="timeText">00:00</strong></div>
+
+        <button id="pauseBtn">Ⅱ PAUSE</button>
+    </div>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="700" height="476"></canvas>
+    </div>
+
+    <div class="controls">
+        <button data-dir="up">▲</button>
+        <div>
+            <button data-dir="left">◀</button>
+            <button data-dir="down">▼</button>
+            <button data-dir="right">▶</button>
+        </div>
+    </div>
+
+    <p id="hintText">Find the keys and escape!</p>
+</section>
+
+<!-- GAME OVER / PAUSE / WIN -->
+<div id="overlay" class="overlay hidden">
+    <div class="overlay-card">
+        <p id="overlayEyebrow">THE DARKNESS WAITS</p>
+        <h2 id="overlayTitle">PAUSED</h2>
+        <p id="overlayText">Take a breath.</p>
+
+        <button id="resumeBtn" class="primary">CONTINUE</button>
+        <button id="restartBtn" class="secondary">RESTART</button>
+        <button id="menuBtn" class="secondary">MAIN MENU</button>
+    </div>
+</div>
+
+<!-- INSTRUCTIONS -->
+<div id="helpOverlay" class="overlay hidden">
+    <div class="overlay-card">
+        <h2>HOW TO PLAY</h2>
+        <p>WASD or arrow keys to move.</p>
+        <p>Use mobile directional buttons on phones.</p>
+        <p>Collect all keys to unlock the exit.</p>
+        <p>Collect wax to restore candle energy.</p>
+        <p>Avoid ghosts and survive all four levels.</p>
+        <button id="closeHelpBtn" class="primary">GOT IT</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

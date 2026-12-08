@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080c0d;
+    color: white;
+    font-family: Inter, Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    touch-action: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* HEADER */
+
+.topbar {
+    height: 65px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #303b39;
+}
+
+.topbar h2 {
+    font-family: Cinzel, serif;
+    letter-spacing: 2px;
+}
+
+.topbar span {
+    color: #d9a45c;
+    font-size: 11px;
+}
+
+.topbar button {
+    padding: 10px;
+    background: #17201f;
+    border: 1px solid #56615d;
+    color: white;
+    border-radius: 5px;
+}
+
+/* MENU */
+
+.screen {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-card {
+    background: #121a1b;
+    border: 1px solid #4b5550;
+    padding: 45px 35px;
+    width: min(430px, 90%);
+    text-align: center;
+    box-shadow: 0 20px 70px #000;
+}
+
+.eyebrow {
+    color: #d9a45c;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.menu-card h1 {
+    font-family: Cinzel, serif;
+    font-size: 75px;
+    line-height: 1;
+    margin: 25px 0;
+    letter-spacing: 5px;
+}
+
+.menu-card h1 span {
+    color: #d9a45c;
+}
+
+.menu-card p {
+    color: #aeb9b5;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.primary,
+.secondary {
+    width: 100%;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.primary {
+    background: linear-gradient(100deg, #b77b3d, #edc27c);
+    color: #17120c;
+    border: none;
+}
+
+.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #66706c;
+}
+
+.difficulty {
+    margin-top: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* GAME */
+
+#gameScreen {
+    width: min(950px, 96%);
+    margin: 25px auto;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 11px;
+    color: #c5c9c5;
+    flex-wrap: wrap;
+}
+
+.hud strong {
+    display: block;
+    margin-top: 5px;
+    color: #eac17e;
+    font-size: 14px;
+}
+
+.bar {
+    width: 130px;
+    height: 7px;
+    background: #333;
+    margin-top: 7px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#candleBar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #b94d37, #f1c16b);
+}
+
+.hud button {
+    padding: 10px;
+    background: #18201f;
+    border: 1px solid #65706b;
+    color: white;
+    border-radius: 5px;
+}
+
+.game-container {
+    border: 2px solid #414c48;
+    background: #020404;
+    box-shadow: 0 15px 50px #000;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    touch-action: none;
+}
+
+/* MOBILE CONTROLS */
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: 20px auto;
+}
+
+.controls button {
+    width: 48px;
+    height: 42px;
+    background: #202a28;
+    color: #e7bb78;
+    border: 1px solid #67716d;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.controls button:active {
+    background: #9b6937;
+}
+
+#hintText {
+    text-align: center;
+    color: #d9ad70;
+    font-size: 13px;
+}
+
+/* OVERLAYS */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: #000d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.overlay-card {
+    width: min(420px, 95%);
+    background: #141c1d;
+    border: 1px solid #70766e;
+    padding: 35px;
+    text-align: center;
+}
+
+.overlay-card h2 {
+    font-family: Cinzel, serif;
+    color: #e5b56c;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.overlay-card p {
+    color: #bfc7c3;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+@media(max-width:600px) {
+    .menu-card h1 {
+        font-size: 58px;
+    }
+
+    .topbar h2 {
+        font-size: 15px;
+    }
+
+    .hud {
+        font-size: 9px;
+        gap: 8px;
+    }
+
+    .bar {
+        width: 85px;
+    }
+
+    #gameScreen {
+        margin-top: 15px;
+    }
+}

@@ -1,7 +1,13 @@
 # 🕯 CANDLE RUN (G0239)
 
 A 2D top-down horror survival maze game built with **HTML5**, **CSS3**, and **Vanilla JavaScript**. Navigate procedurally generated haunted mazes with only a flickering candle to light your way, collect keys to unlock the exit, gather wax to keep your flame alive, and evade stalking ghosts across four escalating levels.
+---
 
+## 🎮 Play the Game
+
+[CLICK HERE TO PLAY CANDLE RUN](YOUR_GITHUB_PAGES_LINK)
+
+---
 ---
 
 ## ✨ Features
